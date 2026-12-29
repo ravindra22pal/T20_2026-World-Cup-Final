@@ -6,7 +6,7 @@ Power BI Sports Analytics | ICC T20 World Cup 2026 Final Dashboard
 T20 World Cup 2026 Final Dashboard
 
 ## 🖼️ Dashboard Preview
-![IPL.pbix](IPL 2026.png)
+![T20.pbix](T20 2026.png)
 
 ## 🛠️ Tools & Techniques Used
 - **Power BI:** Data modeling, DAX measures, interactive slicers, custom visual theme
