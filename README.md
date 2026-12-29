@@ -1,4 +1,4 @@
-# IPL_2026-World-Cup-Final
+# T20_2026-World-Cup-Final
 Power BI Sports Analytics | ICC T20 World Cup 2026 Final Dashboard
 
 
